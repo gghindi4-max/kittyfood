@@ -1,0 +1,37 @@
+:root{
+    --primary-color: #9E6240
+    --secondary-color: #DEA47E;
+    --auxilliary-color: #FFFFFF;
+    --title-text: 48px;
+    --sub-title-text: 32px;
+    --paragraph-text: 16px; 
+    --nav-text: 18px;
+    --small-text: 14px;
+    --text-font: 'Poppins', sans-serif;
+}
+body{
+    margin=0
+}
+nav{
+    background-color: #9E6240;
+}
+
+nav>ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav>ul>li{
+    list-style-type: none;
+    padding-right: 18px;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-size: var(--paragraph-text);
+}
+.elephant-image{
+    width: 50px;
+    height: auto;   
+}

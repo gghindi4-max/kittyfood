@@ -1,0 +1,30 @@
+.hide-mobile {
+  display: none;
+}
+
+body {
+  background-color: #fffae6;
+  font-family: inter;
+}
+
+.wrap {
+  margin: 2em;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav ul {  
+  background-color: white;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  margin: 0;
+  list-style: none;
+  width: 40%;
+  text-align: right;
+}
