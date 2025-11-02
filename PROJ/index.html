@@ -15,11 +15,6 @@ opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital
     />
     <link rel="stylesheet" href="css/main.css" />
   </head>
-
-
-
-
-
   <body>
     <div class="wrap">
       <header>
@@ -30,13 +25,14 @@ opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital
           <div class="divider hide-mobile"></div>
           <a href="#" class="home hide-mobile">Home</a>
         </div>
+
         <nav>
-          <ul>
-          <a href="#" class="menu-open">
+          <a href="#" class="menu-open hide-desktop">
             <img src="menu.svg" alt="open menu" />
           </a>
-            <li>
-              <a href="#" class="menu close">
+          <ul>
+            <li class="hide-desktop">
+              <a href="#" class="menu-close">
                 <img src="close.svg" alt="close menu" />
               </a>
             </li>
@@ -66,7 +62,20 @@ opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital
         </div>
       </div>
     </div>
->
+
+    <script>
+      const menu = document.queryselector('nav ul');
+      const menuBtn = document.queryselector('.menu-open');
+      const closeBtn = document.queryselector('.menu-close');
+
+      menuBtn.addEventListener('click', () => {
+        menu.classList.add('open');
+      });
+
+      closeBtn.addEventListener('click', () => {
+        menu.classList.remove('open');
+      });
+    </script>
 
   </body>
 </html>
