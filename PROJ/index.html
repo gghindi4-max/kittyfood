@@ -57,16 +57,16 @@ opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital
       <div class="cat-container">
         <div class="cat">
           <img src="cat.svg" alt="cat illustration" />
-          <div class="inner-cirle"></div>
+          <div class="inner-circle"></div>
           <div class="outer-circle"></div>
         </div>
       </div>
     </div>
 
     <script>
-      const menu = document.queryselector('nav ul');
-      const menuBtn = document.queryselector('.menu-open');
-      const closeBtn = document.queryselector('.menu-close');
+      const menu = document.querySelector('nav ul');
+      const menuBtn = document.querySelector('.menu-open');
+      const closeBtn = document.querySelector('.menu-close');
 
       menuBtn.addEventListener('click', () => {
         menu.classList.add('open');
@@ -76,6 +76,5 @@ opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital
         menu.classList.remove('open');
       });
     </script>
-
   </body>
 </html>
